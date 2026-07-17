@@ -1,0 +1,8 @@
+gradio>=5.0,<7
+google-genai>=2.3
+pypdf>=5.0
+langchain-text-splitters>=0.3
+langchain-community>=0.3
+langchain-huggingface>=0.1
+faiss-cpu>=1.9
+sentence-transformers>=3.0

@@ -1,0 +1,7 @@
+{
+  "project": "VíaNova Bank OCI",
+  "entrypoint": "app.py",
+  "port": 7860,
+  "pdf": "data/Documentacion_ViaNova_Bank.pdf",
+  "secret": "GEMINI_API_KEY"
+}

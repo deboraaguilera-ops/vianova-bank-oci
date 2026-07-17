@@ -1,0 +1,14 @@
+services:
+  vianova:
+    build: .
+    container_name: vianova-bank
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "7860:7860"
+    volumes:
+      - huggingface-cache:/app/.cache/huggingface
+
+volumes:
+  huggingface-cache:
