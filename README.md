@@ -4,23 +4,23 @@ Chatbot RAG académico para consultar la documentación ficticia de VíaNova Ban
 
 ## Tecnologías
 
-- Python
-- Gradio
-- Gemini API
-- FAISS
-- Sentence Transformers
-- Docker
-- Oracle Cloud Infrastructure Compute
+* Python
+* Gradio
+* Gemini API
+* FAISS
+* Sentence Transformers
+* Docker
+* Oracle Cloud Infrastructure Compute
 
-## Estructura
+## Arquitectura
 
 ```text
 vianova-bank-oci/
 ├── app.py
 ├── data/
-│   └── Documentacion_ViaNova_Bank.pdf
+│   └── Documentacion\\\_ViaNova\\\_Bank.pdf
 ├── notebooks/
-│   └── ViaNova_Bank_Alura_Agente_Colab.ipynb
+│   └── ViaNova\\\_Bank\\\_Alura\\\_Agente\\\_Colab.ipynb
 ├── scripts/
 │   └── deploy.sh
 ├── .env.example
@@ -30,8 +30,8 @@ vianova-bank-oci/
 ├── docker-compose.yml
 ├── requirements.txt
 ├── GITHUB.md
-├── GUIA_OCI.md
-├── MIGRACION_COLAB_OCI.md
+├── GUIA\\\_OCI.md
+├── MIGRACION\\\_COLAB\\\_OCI.md
 └── README.md
 ```
 
@@ -54,14 +54,14 @@ http://localhost:7860
 La API key se configura solamente en `.env`:
 
 ```env
-GEMINI_API_KEY=tu_clave_real
+GEMINI\\\_API\\\_KEY=tu\\\_clave\\\_real
 ```
 
 `.env` está excluido mediante `.gitignore` y nunca debe subirse a GitHub.
 
 ## OCI
 
-Consulta `GUIA_OCI.md` para el despliegue y `GITHUB.md` para publicar el repositorio.
+Consulta `GUIA\\\_OCI.md` para el despliegue y `GITHUB.md` para publicar el repositorio.
 
 ## Comandos útiles
 
@@ -80,10 +80,73 @@ git init
 git add .
 git commit -m "feat: crear agente RAG de ViaNova Bank para OCI"
 git branch -M main
-git remote add origin URL_DEL_REPOSITORIO
+git remote add origin URL\\\_DEL\\\_REPOSITORIO
 git push -u origin main
 ```
 
 ## Uso académico
 
 VíaNova Bank es una fintech ficticia. El proyecto no procesa cuentas ni datos financieros reales.
+
+## Preguntas que el agente puede responder:
+
+¿Abrir una cuenta tiene costo?
+
+¿Cuánto puedo transferir por día?
+
+¿Qué hago si perdí mi tarjeta?
+
+¿Puedo cancelar una transferencia?
+
+¿Por qué mi transferencia está pendiente?
+
+¿Cómo recupero mi contraseña?
+
+¿Puedo pagar un crédito antes de tiempo?
+
+¿VíaNova pide códigos por teléfono?
+
+¿Qué hago con una compra desconocida?
+
+¿Cuánto tarda la verificación de identidad?
+
+¿Las metas de ahorro generan intereses?
+
+¿Cuánto cuesta extraer en otro cajero?
+
+## Respuestas que el agente puede generar:
+
+No. La apertura y el mantenimiento mensual de la cuenta digital son gratuitos.
+
+Hasta G. 15.000.000 por día, con un máximo de G. 5.000.000 por operación.
+
+Bloquéala inmediatamente desde la aplicación y solicita una reposición. La reposición por pérdida o
+
+robo cuesta G. 35.000.
+
+Una transferencia confirmada no puede cancelarse automáticamente. Debes contactar soporte
+
+cuanto antes para solicitar una gestión de recuperación.
+
+Puede existir una revisión de seguridad o una demora de la entidad receptora. No repitas la
+
+operación y espera hasta 24 horas hábiles antes de abrir un reclamo.
+
+Utiliza la opción "Olvidé mi contraseña" y valida tu teléfono o correo registrado.
+
+Sí. El pago anticipado no tiene comisión.
+
+No. VíaNova nunca pide contraseñas, PIN ni códigos de verificación por llamada, chat o correo.
+
+Bloquea la tarjeta, cambia tu contraseña si sospechas acceso no autorizado y reporta la compra
+
+desde la aplicación.
+
+Puede ser inmediata o requerir una revisión manual de hasta 48 horas hábiles.
+
+No en la versión académica de VíaNova.
+
+La comisión ficticia es de G. 12.000 por operación, sin contar posibles cargos informados por el
+
+operador del cajero.
+
