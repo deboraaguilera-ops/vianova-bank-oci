@@ -1,0 +1,21 @@
+name: CI de Prueba
+
+# Controla cuándo se ejecutará el flujo de trabajo
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+# Un flujo de trabajo se compone de uno o más trabajos (jobs)
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      # Descarga el código del repositorio
+      - uses: actions/checkout@v4
+
+      # Un único paso de prueba para verificar que funciona
+      - name: Ejecutar un script de prueba
+        run: echo "¡El flujo de trabajo funciona correctamente!"
