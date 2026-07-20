@@ -18,9 +18,9 @@ Chatbot RAG académico para consultar la documentación ficticia de VíaNova Ban
 vianova-bank-oci/
 ├── app.py
 ├── data/
-│   └── Documentacion\\\_ViaNova\\\_Bank.pdf
+│   └── Documentacion\\\\\\\_ViaNova\\\\\\\_Bank.pdf
 ├── notebooks/
-│   └── ViaNova\\\_Bank\\\_Alura\\\_Agente\\\_Colab.ipynb
+│   └── ViaNova\\\\\\\_Bank\\\\\\\_Alura\\\\\\\_Agente\\\\\\\_Colab.ipynb
 ├── scripts/
 │   └── deploy.sh
 ├── .env.example
@@ -30,8 +30,8 @@ vianova-bank-oci/
 ├── docker-compose.yml
 ├── requirements.txt
 ├── GITHUB.md
-├── GUIA\\\_OCI.md
-├── MIGRACION\\\_COLAB\\\_OCI.md
+├── GUIA\\\\\\\_OCI.md
+├── MIGRACION\\\\\\\_COLAB\\\\\\\_OCI.md
 └── README.md
 ```
 
@@ -54,14 +54,14 @@ http://localhost:7860
 La API key se configura solamente en `.env`:
 
 ```env
-GEMINI\\\_API\\\_KEY=tu\\\_clave\\\_real
+GEMINI\\\\\\\_API\\\\\\\_KEY=tu\\\\\\\_clave\\\\\\\_real
 ```
 
 `.env` está excluido mediante `.gitignore` y nunca debe subirse a GitHub.
 
 ## OCI
 
-Consulta `GUIA\\\_OCI.md` para el despliegue y `GITHUB.md` para publicar el repositorio.
+Consulta `GUIA\\\\\\\_OCI.md` para el despliegue y `GITHUB.md` para publicar el repositorio.
 
 ## Comandos útiles
 
@@ -80,7 +80,7 @@ git init
 git add .
 git commit -m "feat: crear agente RAG de ViaNova Bank para OCI"
 git branch -M main
-git remote add origin URL\\\_DEL\\\_REPOSITORIO
+git remote add origin URL\\\\\\\_DEL\\\\\\\_REPOSITORIO
 git push -u origin main
 ```
 
@@ -149,4 +149,14 @@ No en la versión académica de VíaNova.
 La comisión ficticia es de G. 12.000 por operación, sin contar posibles cargos informados por el
 
 operador del cajero.
+
+## Link del proyecto y evidencias:
+
+Actualmente el proyecto se encuentra deployado y funcionando en producción.
+
+http://148.116.106.122:7860/
+
+
+
+
 
