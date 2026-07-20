@@ -156,6 +156,7 @@ Actualmente el proyecto se encuentra deployado y funcionando en producción.
 
 http://148.116.106.122:7860/
 
+<img width="1912" height="717" alt="image" src="https://github.com/user-attachments/assets/2aab079c-d888-439f-b1ed-0311016575e1" />
 
 
 
