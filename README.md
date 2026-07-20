@@ -160,5 +160,5 @@ http://148.116.106.122:7860/
 
 <img width="1919" height="902" alt="image" src="https://github.com/user-attachments/assets/c9e6ba16-47d0-4d5d-b468-c010107d663c" />
 
-
+Badge: [![CI de Prueba](https://github.com/deboraaguilera-ops/vianova-bank-oci/actions/workflows/main.yml/badge.svg)](https://github.com/deboraaguilera-ops/vianova-bank-oci/actions/workflows/main.yml)
 
